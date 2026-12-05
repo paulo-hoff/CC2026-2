@@ -198,13 +198,14 @@ export function renderPagination(info, els) {
 // [/F27]
 
 // [F28] Aviso de operação bem-sucedida
-// NOT_IMPLEMENTED:F28
 /**
  * Mostra uma mensagem de sucesso em `el` (veja showError como modelo).
  * Classe obrigatória: message-success. Estilo em css/components.css.
  */
 export function showSuccess(text, el) {
-  // TODO(F28)
+  el.className = 'messages message message-success';
+  el.textContent = text;
+  el.hidden = false;
 }
 // [/F28]
 

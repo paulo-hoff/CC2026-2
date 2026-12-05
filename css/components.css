@@ -80,6 +80,11 @@
 }
 
 /* [F28] Estilo da mensagem de sucesso (classe message-success, como seletor de classe) */
+.message-success {
+  background: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid var(--success-text);
+}
 /* [/F28] */
 
 .loading {
