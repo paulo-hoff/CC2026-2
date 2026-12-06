@@ -66,10 +66,9 @@ export async function fetchUsers(fetchFn = globalThis.fetch) {
 // [/F11]
 
 // [F12] Buscar publicações na API
-// NOT_IMPLEMENTED:F12
 /** @returns {Promise<object[]|null>} lista de GET {API_BASE}/posts */
 export async function fetchPosts(fetchFn = globalThis.fetch) {
-  return null; // TODO(F12)
+  return fetchJSON(`${API_BASE}/posts`, fetchFn);
 }
 // [/F12]
 
